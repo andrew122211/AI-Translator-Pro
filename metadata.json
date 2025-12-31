@@ -1,0 +1,7 @@
+{
+  "name": "Gemini AI Multi-Language Translator",
+  "description": "A powerful real-time translator app powered by Gemini 3 Flash with built-in text-to-speech and speech-to-text capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
